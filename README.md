@@ -35,5 +35,6 @@ A menu-driven C program that registers and logs in users without saving their pa
 This is a learning project, so do not enter real passwords. It uses rand() for salts and repeated SHA-256. Real systems should use a secure random generator and Argon2id or bcrypt.
 
 ## Authors
-Lesley Angel Ncube
+Lesley Angel Ncube  
 Peter Anesu Chakaoneni
+Luckmore Mahonye
