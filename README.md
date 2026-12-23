@@ -36,3 +36,4 @@ This is a learning project, so do not enter real passwords. It uses rand() for s
 
 ## Author
 Lesley Angel Ncube
+Peter Anesu Chakaoneni
